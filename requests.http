@@ -1,0 +1,26 @@
+### Create a user
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{ "name": "Ada", "email": "ada@example.com", "age": 25 }
+
+### Get all users
+GET http://localhost:3000/users
+
+### Get one user
+GET http://localhost:3000/users/1
+
+### Update a user
+PUT http://localhost:3000/users/1
+Content-Type: application/json
+
+{ "name": "Ada", "email": "ada@example.com", "age": 26 }
+
+### Invalid data (should give 400)
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{ "name": "" }
+
+### Delete a user
+DELETE http://localhost:3000/users/1

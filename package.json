@@ -1,0 +1,25 @@
+{
+  "name": "task-4-rest-api",
+  "version": "1.0.0",
+  "description": "CRUD API built with Node.js and Express. Data is kept in memory and resets on restart.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZachOG10/saiket-task-4-API.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ZachOG10/saiket-task-4-API/issues"
+  },
+  "homepage": "https://github.com/ZachOG10/saiket-task-4-API#readme"
+}
